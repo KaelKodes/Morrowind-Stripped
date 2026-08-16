@@ -6,12 +6,13 @@ Morrowind-Stripped uses Morrowind’s native **Combat / Stealth / Magic** split 
 
 - Each character has **1 combat profession + 1 crafting profession**.
 - Skill tiers (every 20 points):
-  1. Novice
-  2. Apprentice
-  3. Journeyman
-  4. Expert
-  5. Master
-- **Combat / magic skills:** anyone may use them at **Novice** quality. Past Novice requires a **designated teacher** and profession ownership (or Great Teacher grant).
+  1. Novice (0–19)
+  2. Apprentice (20–39)
+  3. Journeyman (40–59)
+  4. Expert (60–79)
+  5. Master (80–100)
+- **For now, tiers are level-cap gates only.** Being granted Apprentice/Journeyman/etc. lets you raise that skill into that band. Extra per-tier mechanical unlocks are TBD and will be decided later with players.
+- **Combat / magic skills:** anyone may use them in the **Novice band**. Past Novice requires a **designated teacher** and profession ownership (or Great Teacher grant).
 - **Crafting:** profession-exclusive. No off-profession crafting verbs or gated materials.
 - High skill ≠ teacher. Only appointed teachers can grant advancement.
 - Authority cascades from **Admin / Great Teacher** downward so the world can eventually self-govern.
@@ -176,7 +177,7 @@ Examples: werewolves, vampires, cultists, necromancers.
 
 ## Parked / TBD
 
-- Exact Warrior melee list edge cases (already largely set)
+- Per-tier mechanical payoffs beyond the level-cap gate (sit-down with players)
 - Tailor raw-material source profession
 - Full mob/fish/plant/chest loot table rewrite
 - PMC rulesets and application pipeline
