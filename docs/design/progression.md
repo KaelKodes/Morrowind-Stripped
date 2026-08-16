@@ -124,9 +124,9 @@ Crafting is hard-gated. If you don’t have the profession, you don’t get the 
 | **Weaponsmith** | Weapons | Ingots, wood, leather as needed |
 | **Armorsmith** | Armor | Ingots, leather, etc. |
 | **Blacksmith** | Weapons **and** armor | Same supply chain; **rare superseding path** |
-| **Tailor** | Cloth / silk clothing | **Cotton** (must be added/supported in content) and other fibers TBD |
+| **Tailor** | Cloth / silk clothing | **Cotton** (content to add); **silk** likely from spiders/similar drops |
 | **Alchemist** | Potions via alchemy tools | Ingredients (see gathering) |
-| **Enchanter** | Enchanted items / scrolls | Souls, gear, tables |
+| **Enchanter** | Enchanted items / scrolls; may craft Soultrap weapons/scrolls for others | Filled soul gems via network (casters / their own trap gear) |
 | **Cook** | Meals / food benefits | Raw meat, fish, ingredients |
 
 ### Gathering / material chain
@@ -137,9 +137,10 @@ Crafting is hard-gated. If you don’t have the profession, you don’t get the 
 | Ore veins | **Prospector only** | Ingots → smiths |
 | Trees | **Lumberjack only** | Timber / coal → smiths etc. |
 | Flowers / most plants | **Anyone** | Alchemy ingredients (and similar) |
+| Souls / filled gems | Enchanters don’t casually farm souls alone. Souls come from people who can cast **Soultrap** and fill gems, or from **weapons/scrolls the Enchanter makes** so others can trap for them. Niche skill; hard to train without a network. | Enchanted gear / scrolls |
 | Cotton | World content to add; Tailor input | Cloth goods |
+| Silk | Likely spider (or similar) drops — content TBD | Fine cloth / Tailor input |
 | Raw meat / fish | World creature drops / fishing content | Cook meals |
-| Souls / soul gems | Enchanter pipeline TBD | Enchanted gear / scrolls |
 
 Smiths (weapon/armor/blacksmith) pull from **ingots + wood + leather** as recipes require. That is the cross-profession economy pressure.
 
