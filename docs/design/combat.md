@@ -130,18 +130,32 @@ Heavier armor can make defense recovery a bit more expensive. Armor **type skill
 
 ---
 
-## Magic vs shields
+## Magic combat
+
+Magic is **rare** in this world and should feel exceptional when it appears.
+
+- Spells do **not** auto-connect. The caster must **aim and actually hit** the target (player skill / placement).
+- On connect, resolve in order:
+  1. Raised-shield partial mitigation for eligible direct damage (see below), if any
+  2. Resist / Reflect / Absorb / other magicka defenses
+  3. Final damage or effect
+- Magic is not a common substitute for steel; most fights are physical.
+
+### Magic vs shields
 
 - No full spell block by default.
 - Raised mundane shields can **partially mitigate Destruction-like direct damage** (never 100%).
 - Only the **mitigated portion** costs block stamina.
-- Unmitigated remainder hits normally and does **not** charge block stamina.
+- Unmitigated remainder continues into resist/reflect resolution and does **not** charge block stamina.
 - Spell parry / bat: **no for now** (possible perk later).
 - Enchanted shields are the future “actually good vs magic” fantasy.
 
 ### Mitigation order (current lock, revisit in playtest)
 
-**Shield mitigation first, then resists on the remainder.**
+On a connecting destruction hit against a raised shield:
+
+1. **Shield mitigation** (partial)
+2. **Resist / Reflect / related effects** on the remainder
 
 Working numbers for raised shield vs destruction:
 
@@ -167,3 +181,4 @@ NPCs use the same verbs:
 - Parry window lengths by skill
 - 2H parry window / absorb deltas
 - Shield-vs-magic mitigation caps
+- Whether vanilla-style cast-chance failure exists at all (default lean: no ghost fails; aim + magicka + defenses matter)

@@ -124,14 +124,29 @@ Crafting is hard-gated. If you don’t have the profession, you don’t get the 
 | **Weaponsmith** | Weapons | Ingots, wood, leather as needed |
 | **Armorsmith** | Armor | Ingots, leather, etc. |
 | **Blacksmith** | Weapons **and** armor | Same supply chain; **rare superseding path** |
-| **Tailor** | Cloth / silk clothing | Fiber sources TBD |
-| **Alchemist** | Potions via alchemy tools | Ingredients |
+| **Tailor** | Cloth / silk clothing | **Cotton** (must be added/supported in content) and other fibers TBD |
+| **Alchemist** | Potions via alchemy tools | Ingredients (see gathering) |
 | **Enchanter** | Enchanted items / scrolls | Souls, gear, tables |
 | **Cook** | Meals / food benefits | Raw meat, fish, ingredients |
 
+### Gathering / material chain
+
+| Source | Who can get it | Becomes |
+|---|---|---|
+| Animal hides | **Hunter only** | Leather → Leatherworker / smiths as needed |
+| Ore veins | **Prospector only** | Ingots → smiths |
+| Trees | **Lumberjack only** | Timber / coal → smiths etc. |
+| Flowers / most plants | **Anyone** | Alchemy ingredients (and similar) |
+| Cotton | World content to add; Tailor input | Cloth goods |
+| Raw meat / fish | World creature drops / fishing content | Cook meals |
+| Souls / soul gems | Enchanter pipeline TBD | Enchanted gear / scrolls |
+
+Smiths (weapon/armor/blacksmith) pull from **ingots + wood + leather** as recipes require. That is the cross-profession economy pressure.
+
 ### Economy notes
 
-- **Raw meat / fish / many ingredients** come from world creatures and gathering. Loot tables need a full retune.
+- **Raw meat / fish / plant ingredients** need a full loot/gather table retune.
+- **Cotton must be present** in the world for Tailor to function.
 - Equipment from monsters/chests is **very rare**. Most gear is player-made or exceptional finds.
 - The intended game is an **economy / society sim**: work, guard, govern, teach — then also survive player-driven great threats.
 
@@ -177,9 +192,11 @@ Examples: werewolves, vampires, cultists, necromancers.
 
 ## Parked / TBD
 
+- **Chargen** — custom modstack/scripts; deep dive deferred until ready
 - Per-tier mechanical payoffs beyond the level-cap gate (sit-down with players)
-- Tailor raw-material source profession
-- Full mob/fish/plant/chest loot table rewrite
+- Silk / secondary tailor fibers beyond cotton
+- Full mob/fish/plant/chest loot table rewrite (incl. cotton placement)
 - PMC rulesets and application pipeline
 - Mercantile / Speechcraft soft systems
 - Whether Armorer-as-repair exists as a smith-only verb distinct from crafting
+- Enchanter soul acquisition pipeline
