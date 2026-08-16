@@ -187,17 +187,26 @@ Examples: werewolves, vampires, cultists, necromancers.
 - Strict RP rules.
 - Extra abilities normal players do not have.
 - **Additional layer on top of** normal 1 combat + 1 craft professions.
-- Exact kits TBD.
+- **Full PMC rules = separate deep dive** (not part of this design pass).
+
+---
+
+## Platform
+
+Built on **OpenMW** plus a **custom server engine** (Tamriel Online stack). Profession gates, economy verbs, and chargen live in that mod/script layer.
+
+Local project path on your machine: `D:\Tamriel Online`  
+*(Not available in this cloud agent workspace — only `Morrowind-Stripped` is linked here.)*
 
 ---
 
 ## Parked / TBD
 
-- **Chargen** — custom modstack/scripts; deep dive deferred until ready
+- **Chargen** — custom modstack/scripts; deep dive when ready
+- **PMC rules** — separate deep dive
 - Per-tier mechanical payoffs beyond the level-cap gate (sit-down with players)
-- Silk / secondary tailor fibers beyond cotton
-- Full mob/fish/plant/chest loot table rewrite (incl. cotton placement)
-- PMC rulesets and application pipeline
+- Spider/silk drop tuning; cotton world placement
+- Full mob/fish/plant/chest loot table rewrite
 - Mercantile / Speechcraft soft systems
 - Whether Armorer-as-repair exists as a smith-only verb distinct from crafting
-- Enchanter soul acquisition pipeline
+- Who may cast Soultrap (Novice anyone vs taught) vs Enchanter-made trap gear dependency
