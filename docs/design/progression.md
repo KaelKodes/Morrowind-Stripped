@@ -52,12 +52,13 @@ Mapped from vanilla specializations:
 
 - Marksman, Short Blade, Hand-to-hand
 - Light Armor, Medium Armor
-- Sneak, Security
+- Sneak
 - Acrobatics (past 19; shared gate with Warrior)
 
 **Notes:**
 
-- Sneak and Security stay on the Ranger sheet, but the **Thief House** are the ones who teach and advance them.
+- Sneak stays on the Ranger sheet, but the **Thief House** are the ones who teach and advance it.
+- **Security is not a Stealth/Ranger skill.** It is **Thief House only**.
 - Mercantile / Speechcraft are not hard-owned combat power yet (RP / soft systems later).
 - Hunter is a **crafting profession**; Ranger is the stealth combat path. Name overlap is acceptable.
 
@@ -103,7 +104,7 @@ Mapped from vanilla specializations:
 | Agility | Block, Light Armor, Marksman, Sneak | Block → Warrior; Light/Marksman/Sneak → Ranger (Sneak via Thief House teachers) |
 | Speed | Athletics, Hand-to-hand, Short Blade, Unarmored | Athletics shared mobility; H2H + Short Blade → Ranger; Unarmored → Scholar |
 | Personality | Illusion, Mercantile, Speechcraft | Illusion → Scholar; Merc/Speech soft/RP for now |
-| Intelligence | Alchemy, Conjuration, Enchant, Security | Conjuration → Scholar; Alchemy/Enchant → crafts; Security → Ranger sheet / Thief House teachers |
+| Intelligence | Alchemy, Conjuration, Enchant, Security | Conjuration → Scholar; Alchemy/Enchant → crafts; **Security → Thief House only** |
 | Willpower | Alteration, Destruction, Mysticism, Restoration | Scholar |
 | Luck | — | General spice |
 
@@ -151,7 +152,8 @@ Crafting is hard-gated. If you don’t have the profession, you don’t get the 
 ### Thief House
 
 - Not a combat profession.
-- Special school/faction that teaches and advances **Sneak** and **Security** for Rangers (and any specially granted students).
+- Owns **Security** entirely (House-only skill path).
+- Also teaches and advances **Sneak** for Rangers (and any specially granted students).
 - Requires future lock/ownership overhaul so player property isn’t freely pickable while instanced dungeon locks/traps still work.
 
 ### Merchant / Priest
